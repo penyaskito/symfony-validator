@@ -67,4 +67,12 @@ interface ConstraintViolationListInterface extends \Traversable, \Countable, \Ar
      * Converts the violation into a string for debugging purposes.
      */
     public function __toString(): string;
+
+    /**
+     * Creates iterator for errors with specific codes.
+     *
+     * @param string|string[] $codes The codes to find
+     */
+    public function findByCodes(string|array $codes): static;
+
 }
